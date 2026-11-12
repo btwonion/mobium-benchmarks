@@ -1,0 +1,9 @@
+scene,setup,runs,avg_ms,avg_fps,low1_fps,p95_ms,extract_entities_ms,extract_block_entities_ms,submit_entities_ms,submit_block_entities_ms,pose_entities_ms,pose_block_entities_ms,tessellate_entities_ms,tessellate_block_entities_ms,prepare_ms,draw_ms,shadow_ms,shadow_extract_ms,shadow_submit_ms,shadow_pose_ms,shadow_tessellate_entities_ms,shadow_tessellate_block_entities_ms,shadow_prepare_ms,shadow_draw_ms
+mob_pen_static,sodium+emf+fa+parts-vertex+cache,3,6.9793,143.28,76.09,11.0997,0.8312,0.0008,1.1962,0.0001,0.1676,0.0000,3.1892,0.0000,3.6686,0.0168,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+mob_pen_live,sodium+emf+fa+parts-vertex+cache,3,7.2632,137.68,74.57,11.4164,0.8406,0.0007,1.2554,0.0001,0.1767,0.0000,3.3928,0.0000,3.8944,0.0177,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+storage_room,sodium+emf+fa+parts-vertex+cache,3,1.4058,711.32,307.57,1.9466,0.0030,0.1023,0.0003,0.0001,0.0000,0.0000,0.0000,0.0000,0.0083,0.0518,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+map_wall,sodium+emf+fa+parts-vertex+cache,3,4.0630,246.12,111.89,4.5762,0.7664,0.0811,0.3527,0.1085,0.0000,0.0000,0.0000,0.0000,1.8337,0.4956,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+display_build,sodium+emf+fa+parts-vertex+cache,3,1.5847,631.02,260.58,2.2044,0.6257,0.0007,0.1238,0.0001,0.0010,0.0000,0.0056,0.0000,0.3099,0.0251,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+item_drops,sodium+emf+fa+parts-vertex+cache,3,4.1818,239.13,34.27,6.8137,0.6203,0.0010,1.4124,0.0001,0.0000,0.0000,0.0000,0.0000,0.5812,0.0125,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+control,sodium+emf+fa+parts-vertex+cache,3,1.2236,817.25,339.48,1.5796,0.0019,0.0006,0.0001,0.0001,0.0000,0.0000,0.0000,0.0000,0.0033,0.0001,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+# build,a484d88
