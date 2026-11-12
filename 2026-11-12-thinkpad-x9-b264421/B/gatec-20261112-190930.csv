@@ -1,0 +1,7 @@
+scene,setup,runs,avg_ms,avg_fps,low1_fps,p95_ms,extract_entities_ms,extract_block_entities_ms,submit_entities_ms,submit_block_entities_ms,pose_entities_ms,pose_block_entities_ms,tessellate_entities_ms,tessellate_block_entities_ms,prepare_ms,draw_ms,shadow_ms,shadow_extract_ms,shadow_submit_ms,shadow_pose_ms,shadow_tessellate_entities_ms,shadow_tessellate_block_entities_ms,shadow_prepare_ms,shadow_draw_ms
+item_drops,sodium+iris+cache,3,85.8162,11.65,9.66,100.7745,0.4124,0.0015,1.5168,0.0000,0.0000,0.0000,0.0000,0.0000,22.9298,0.0202,25.7711,0.4144,1.4606,0.0000,0.0000,0.0000,23.4527,0.0526
+item_drops,sodium+iris+parts+cache,3,38.6179,25.89,16.03,57.1210,0.8690,0.0019,2.2421,0.0001,0.0000,0.0000,0.0000,0.0000,0.4164,0.0266,4.0243,0.8378,2.0703,0.0000,0.0000,0.0000,0.4177,0.0630
+# gate_c_cpu_without_over_with,55.602
+# gate_c_frame_with_over_without,0.450
+# throttled_runs,0
+# build,b264421
