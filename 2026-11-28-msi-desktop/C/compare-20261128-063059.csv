@@ -1,0 +1,10 @@
+scene,setup,runs,avg_ms,avg_fps,low1_fps,p95_ms,extract_entities_ms,extract_block_entities_ms,submit_entities_ms,submit_block_entities_ms,pose_entities_ms,pose_block_entities_ms,tessellate_entities_ms,tessellate_block_entities_ms,prepare_ms,draw_ms,shadow_ms,shadow_extract_ms,shadow_submit_ms,shadow_pose_ms,shadow_tessellate_entities_ms,shadow_tessellate_block_entities_ms,shadow_prepare_ms,shadow_draw_ms
+item_drops,sodium+emf+fa+cache,3,11.5319,86.72,65.39,13.2432,0.3884,0.0002,0.9847,0.0000,0.0000,0.0000,0.0000,0.0000,9.2799,0.0112,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+item_drops,sodium+emf+fa+offload-vertex+cache,3,2.3165,431.69,213.82,3.9908,0.3824,0.0002,1.0201,0.0000,0.0000,0.0000,0.0000,0.0000,0.3721,0.0102,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+# compare_module,vertex_offload
+# compare_frame_with_over_without,0.201
+# compare_cpu_without_over_with,24.941
+# display,VG27AQML1A[0x00000001] 2560x1440@240 (24bit)
+# resolution,2560x1440
+# throttled_runs,0
+# build,072b5d5-dirty
